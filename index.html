@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Hayden Enloe — AI Systems Builder</title>
+<meta name="description" content="Hayden Enloe builds production AI systems: agents, decision tools, and full-stack products. BYU MISM. Founder of Groundwork AI." />
+<meta property="og:title" content="Hayden Enloe — AI Systems Builder" />
+<meta property="og:description" content="Production AI agents, decision tools, and full-stack products. I design, build, deploy, and own the outcome." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#FBF9F5; --surface:#FFFFFF; --alt:#F3EFE7;
+    --ink:#221D17; --muted:#6F665A; --line:#E7E0D3;
+    --accent:#3B5BDB; --accent-soft:rgba(59,91,219,0.08);
+    --serif:'Fraunces',Georgia,serif; --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --shadow:0 1px 2px rgba(34,29,23,0.04),0 12px 32px -16px rgba(34,29,23,0.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .serif{font-family:var(--serif);font-weight:500;letter-spacing:-0.01em}
+  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.02em;color:var(--accent);text-transform:none}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(140%) blur(10px);background:rgba(251,249,245,0.82);border-bottom:1px solid transparent;transition:border-color .3s}
+  nav.scrolled{border-bottom-color:var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:var(--serif);font-weight:600;font-size:1.05rem;letter-spacing:-0.01em}
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{font-size:.92rem;font-weight:500;color:var(--muted);transition:color .2s}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-cta{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff!important;padding:9px 18px;border-radius:999px;font-size:.9rem;font-weight:600;box-shadow:0 10px 22px -10px rgba(59,91,219,.6);transition:transform .2s}
+  .nav-cta:hover{transform:translateY(-1px)}
+  @media(max-width:720px){.nav-links a:not(.nav-cta){display:none}}
+
+  /* HERO */
+  .hero{position:relative;overflow:hidden;padding:92px 0 72px}
+  .hero-glow{position:absolute;inset:0;pointer-events:none;background:
+     radial-gradient(540px 320px at 78% 8%,rgba(59,91,219,.10),transparent 70%),
+     radial-gradient(620px 380px at 8% 30%,rgba(214,188,140,.16),transparent 70%)}
+  .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.7rem,6.2vw,4.6rem);line-height:1.03;letter-spacing:-0.02em;margin:18px 0 22px;max-width:16ch}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero p.lede{font-size:clamp(1.05rem,1.8vw,1.28rem);color:var(--muted);max-width:54ch;line-height:1.55}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:34px}
+  .btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.98rem;box-shadow:0 12px 26px -10px rgba(59,91,219,.55);transition:transform .2s}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-ghost{font-weight:600;color:var(--ink);font-size:.98rem;transition:opacity .2s}
+  .btn-ghost:hover{opacity:.6}
+
+  /* STAT STRIP */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px;padding-top:34px;border-top:1px solid var(--line)}
+  .stat .n{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3vw,2.3rem);color:var(--ink);line-height:1}
+  .stat .l{font-size:.86rem;color:var(--muted);margin-top:7px;line-height:1.35}
+  @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr);gap:24px 18px}}
+
+  /* SECTION */
+  section.block{padding:84px 0}
+  .sec-head{max-width:60ch;margin-bottom:42px}
+  .sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;letter-spacing:-0.02em;margin:12px 0 14px}
+  .sec-head p{color:var(--muted);font-size:1.05rem;max-width:56ch}
+  .alt-bg{background:var(--alt)}
+
+  /* WORK GRID */
+  .work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  @media(max-width:820px){.work-grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px 30px 28px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;position:relative}
+  .card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(34,29,23,.05),0 26px 50px -22px rgba(34,29,23,.30)}
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+  .tag{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .pill{font-size:.72rem;font-weight:700;letter-spacing:.02em;padding:5px 11px;border-radius:999px;white-space:nowrap}
+  .pill.live{background:rgba(34,160,90,.12);color:#1d7a45}
+  .pill.shipped{background:var(--accent-soft);color:var(--accent)}
+  .pill.oss{background:rgba(151,71,255,.12);color:#7b3fd1}
+  .pill.delivered{background:rgba(196,128,30,.14);color:#9a6411}
+  .card h3{font-family:var(--serif);font-weight:600;font-size:1.42rem;letter-spacing:-0.01em;margin-bottom:4px}
+  .card .role{font-size:.85rem;color:var(--accent);font-weight:600;margin-bottom:12px}
+  .card p.desc{color:var(--muted);font-size:.97rem;line-height:1.58;margin-bottom:16px}
+  .card ul{list-style:none;margin-bottom:18px}
+  .card li{position:relative;padding-left:20px;font-size:.92rem;color:var(--ink);margin-bottom:7px;line-height:1.5}
+  .card li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:2px;background:var(--accent);opacity:.55}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:6px}
+  .chip{font-size:.76rem;font-weight:600;color:var(--muted);background:var(--paper);border:1px solid var(--line);padding:4px 10px;border-radius:7px}
+
+  /* ALSO BUILT */
+  .also{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:6px}
+  @media(max-width:820px){.also{grid-template-columns:1fr}}
+  .also-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .also-item h4{font-weight:600;font-size:1rem;margin-bottom:3px}
+  .also-item h4 .mini{font-size:.74rem;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-left:8px}
+  .also-item p{font-size:.88rem;color:var(--muted);line-height:1.5}
+
+  /* CAPABILITIES */
+  .cap-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  @media(max-width:900px){.cap-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.cap-grid{grid-template-columns:1fr}}
+  .cap h4{font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:13px}
+  .cap ul{list-style:none}
+  .cap li{font-size:.95rem;color:var(--ink);padding:6px 0;border-bottom:1px solid var(--line)}
+  .cap li:last-child{border-bottom:none}
+
+  /* ABOUT */
+  .about{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:center}
+  @media(max-width:720px){.about{grid-template-columns:1fr;gap:28px;text-align:left}}
+  .about img{width:200px;height:240px;object-fit:cover;object-position:center top;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  @media(max-width:720px){.about img{width:150px;height:180px}}
+  .about h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.1;margin:10px 0 16px;letter-spacing:-0.02em}
+  .about p{color:var(--muted);font-size:1.02rem;line-height:1.65;margin-bottom:14px;max-width:58ch}
+  .about strong{color:var(--ink);font-weight:600}
+
+  /* CONTACT */
+  .contact{text-align:center;padding:90px 0 34px}
+  .contact h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3rem);line-height:1.08;letter-spacing:-0.02em;margin-bottom:18px}
+  .contact p{color:var(--muted);font-size:1.08rem;max-width:48ch;margin:0 auto 32px}
+  .contact-links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  .clink{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+  .clink:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .clink.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+  footer{text-align:center;color:var(--muted);font-size:.82rem;padding:30px 0 46px;border-top:1px solid var(--line);margin-top:60px}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  svg.ic{width:16px;height:16px;flex-shrink:0}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">Hayden Enloe<span>.</span></a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Get in touch
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<header id="top" class="hero">
+  <div class="hero-glow"></div>
+  <div class="wrap">
+    <p class="eyebrow reveal">AI systems builder &middot; M.S. Information Systems Management, BYU</p>
+    <h1 class="reveal">I build AI systems that <em>ship</em>, and keep running.</h1>
+    <p class="lede reveal">Production AI agents, decision tools, and full-stack products. Through my consulting practice, Groundwork AI, and my own products, I design the system, build it, deploy it, and own the outcome.</p>
+    <div class="hero-cta reveal">
+      <a href="#work" class="btn-primary">See the work
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <a href="#contact" class="btn-ghost">Get in touch</a>
+    </div>
+
+    <div class="stats reveal">
+      <div class="stat"><div class="n">3</div><div class="l">live client systems delivered under Groundwork AI</div></div>
+      <div class="stat"><div class="n">810</div><div class="l">dormant leads put back into a sales pipeline by one agent</div></div>
+      <div class="stat"><div class="n">8+</div><div class="l">AI products and apps shipped end to end</div></div>
+      <div class="stat"><div class="n">Claude</div><div class="l">Sonnet 4.6 across agents, RAG, and decision tools</div></div>
+    </div>
+  </div>
+</header>
+
+<section id="work" class="block alt-bg">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2>Real systems, already running.</h2>
+      <p>A mix of client engagements and my own products. Each one is built, deployed, and accountable for a real outcome, not a prototype in a notebook.</p>
+    </div>
+
+    <div class="work-grid">
+
+      <!-- Fleet Disposition -->
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Decision intelligence</span><span class="pill shipped">Built</span></div>
+        <h3>Fleet Disposition Intelligence</h3>
+        <div class="role">Hold-or-sell scoring for trucking fleets</div>
+        <p class="desc">A decision tool that scores every vehicle in a fleet on whether to hold it or sell it, reasoning over operating data and market signals so an operator stops guessing and starts deciding from evidence.</p>
+        <ul>
+          <li>Claude generates a hold/sell recommendation and rationale per asset</li>
+          <li>Trend charts surface depreciation and cost curves over time</li>
+          <li>The same pattern, score an asset and explain the call, maps cleanly to risk and underwriting decisions</li>
+        </ul>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Claude</span><span class="chip">Supabase</span><span class="chip">Chart.js</span></div>
+      </article>
+
+      <!-- Tinted Media -->
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Marketing agency &middot; client</span><span class="pill live">Live</span></div>
+        <h3>&ldquo;Alex&rdquo;, an AI SMS re-engagement agent</h3>
+        <div class="role">Tinted Media &middot; revenue recovered from dead leads</div>
+        <p class="desc">A marketing agency had roughly 810 old lead-form contacts that never booked. Alex texts them in the founder's voice, handles objections, and books qualified intro calls, without blasting a real list of real phone numbers.</p>
+        <ul>
+          <li>Stateless design: each contact's funnel position lives as a CRM tag, so the system is restart-safe and fully visible to the client</li>
+          <li>Compliance built in as guardrails: paced sends, business-hours gating, dead-number detection, opt-out handling</li>
+          <li>Persona defined in editable markdown so the client tunes voice without touching code</li>
+        </ul>
+        <div class="chips"><span class="chip">Claude Sonnet 4.6</span><span class="chip">n8n</span><span class="chip">GoHighLevel</span><span class="chip">SMS / A2P</span></div>
+      </article>
+
+      <!-- People Element -->
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">B2B SaaS, ~50 people &middot; client</span><span class="pill delivered">Delivered</span></div>
+        <h3>AI Operations Audit &amp; Roadmap</h3>
+        <div class="role">People Element &middot; strategy plus a costed plan</div>
+        <p class="desc">A full assessment of where AI actually pays off for a 50-person software company: twelve structured interviews turned into a prioritized, evidence-scored roadmap and a live executive readout.</p>
+        <ul>
+          <li>12 interviews across every department, every claim traced to a real quote</li>
+          <li>Opportunities ranked by an impact-over-effort-and-cost score, with real 2026 costs</li>
+          <li>Shipped a roadmap, a draft AI use policy, a maturity scorecard, a 90-day checklist, and a 16-slide deck</li>
+        </ul>
+        <div class="chips"><span class="chip">Discovery</span><span class="chip">ROI scoring</span><span class="chip">Cited RAG design</span><span class="chip">AI governance</span></div>
+      </article>
+
+      <!-- LumaLanes -->
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Sports-tech startup &middot; client</span><span class="pill shipped">Launching</span></div>
+        <h3>Draft-first AI email agent</h3>
+        <div class="role">LumaLanes &middot; a founder's inbox, handled safely</div>
+        <p class="desc">A solo founder was the bottleneck on every inbound email. This agent reads each message, classifies intent, drafts a reply in the founder's voice, logs the lead, and chases follow-ups, while never sending on its own.</p>
+        <ul>
+          <li>Draft-first safety model: every reply is staged as a Gmail draft for one-click human review</li>
+          <li>A daily follow-up engine so hot leads never go cold</li>
+          <li>Knowledge base in markdown is the single source of truth the founder edits to change behavior</li>
+        </ul>
+        <div class="chips"><span class="chip">Claude</span><span class="chip">Gmail API</span><span class="chip">HubSpot</span><span class="chip">n8n / Keystroke</span></div>
+      </article>
+
+      <!-- Clarity -->
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Open-source product</span><span class="pill oss">Open source</span></div>
+        <h3>Clarity, a therapy co-pilot</h3>
+        <div class="role">Privacy-first, across CLI, iOS, and web</div>
+        <p class="desc">Record a therapy session, get structured notes, and walk into the next appointment prepared. Transcription runs entirely on-device, so audio never leaves the user's machine.</p>
+        <ul>
+          <li>Local Whisper for transcription, Claude for structured analysis at about five cents a session</li>
+          <li>Native iOS app with background recording (React Native, Expo)</li>
+          <li>Shipped as three surfaces: a Python CLI, an iOS app, and a web front end</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Whisper</span><span class="chip">Claude</span><span class="chip">React Native</span><span class="chip">Supabase</span></div>
+      </article>
+
+      <!-- Sales Coach -->
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Live product</span><span class="pill live">Live</span></div>
+        <h3>Adaptive sales roleplay coach</h3>
+        <div class="role">Voice-driven practice that targets your weak spots</div>
+        <p class="desc">An AI sparring partner for discovery calls. It plays realistic prospects, debriefs each call, and gets harder exactly where the rep is weakest, by remembering past mistakes and injecting them into future sessions.</p>
+        <ul>
+          <li>Voice in and voice out using the browser's native speech APIs</li>
+          <li>A memory loop that extracts weaknesses and feeds them back into the persona</li>
+          <li>Deployed and in use at coach.middle-app.com</li>
+        </ul>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">Claude</span><span class="chip">Supabase</span><span class="chip">Web Speech API</span></div>
+      </article>
+
+    </div>
+
+    <p class="eyebrow reveal" style="margin:46px 0 14px">Also built</p>
+    <div class="also">
+      <div class="also-item reveal"><h4>Middle<span class="mini">Multi-channel inbox SaaS</span></h4><p>A unified inbox over email, SMS, and WhatsApp with encrypted credential storage, background email sync, and AI that auto-detects follow-ups. Multi-tenant with row-level security.</p></div>
+      <div class="also-item reveal"><h4>MSP Finder<span class="mini">Acquisition lead pipeline</span></h4><p>A daily Python pipeline that discovers off-market acquisition targets across Apollo, Google Places, and listing sites, enriches and de-dupes them, and pushes qualified leads to Notion.</p></div>
+      <div class="also-item reveal"><h4>Auto PM<span class="mini">Property-management agent</span></h4><p>An AI layer over property management that answers tenant questions by SMS, triages maintenance requests through a clear lifecycle, and routes the rest to the landlord.</p></div>
+      <div class="also-item reveal"><h4>Utah Startup Platform<span class="mini">Gov / civic tech</span></h4><p>A full-stack platform with an AI resource finder and a 3D map of Utah's startup ecosystem. Turborepo monorepo deployed on AWS Lambda and CloudFront via Pulumi.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities" class="block">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Capabilities</p>
+      <h2>What I bring to a team.</h2>
+      <p>I work end to end: from figuring out where AI is worth using, to building the system, to keeping it safe and reliable in production.</p>
+    </div>
+    <div class="cap-grid">
+      <div class="cap reveal">
+        <h4>AI &amp; LLM systems</h4>
+        <ul>
+          <li>Claude (Sonnet 4.6)</li>
+          <li>Prompt engineering &amp; caching</li>
+          <li>RAG with citations</li>
+          <li>Multi-step agents</li>
+          <li>Persona &amp; skill design</li>
+        </ul>
+      </div>
+      <div class="cap reveal">
+        <h4>Build &amp; orchestrate</h4>
+        <ul>
+          <li>Next.js, React, TypeScript</li>
+          <li>Node, Tailwind</li>
+          <li>n8n &amp; Keystroke</li>
+          <li>Cron / webhook automation</li>
+          <li>Supabase, PostgreSQL</li>
+        </ul>
+      </div>
+      <div class="cap reveal">
+        <h4>Data &amp; integrations</h4>
+        <ul>
+          <li>Twilio, GoHighLevel</li>
+          <li>HubSpot, Gmail / IMAP</li>
+          <li>Whisper, Notion, DocuSign</li>
+          <li>Chart.js, data viz</li>
+          <li>Row-level security</li>
+        </ul>
+      </div>
+      <div class="cap reveal">
+        <h4>How I work</h4>
+        <ul>
+          <li>Safety-first: draft-first, guardrails</li>
+          <li>Compliance built in, not bolted on</li>
+          <li>Evidence-based prioritization</li>
+          <li>Stateless, restart-safe design</li>
+          <li>Own the outcome, not the demo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="block alt-bg">
+  <div class="wrap about">
+    <img class="reveal" src="hayden.jpg" alt="Hayden Enloe" />
+    <div class="reveal">
+      <p class="eyebrow">About</p>
+      <h2>I diagnose, build, and own what ships.</h2>
+      <p>I'm Hayden Enloe. I just finished a master's in Information Systems Management at BYU, and I build production AI systems: the kind that run unattended, handle real customers, and stay safe doing it.</p>
+      <p>I run <strong>Groundwork AI</strong>, a consulting practice where I find where AI actually pays off for a business and then build and maintain the systems that deliver it. Across client work and my own products I have shipped AI agents, decision tools, and full-stack apps end to end. I stay close to the work, accountable for what goes live, and invested in seeing it pay off.</p>
+      <p>I'm drawn to problems where a careful AI system replaces slow, manual, error-prone work, especially in domains like risk and operations where accuracy and trust actually matter.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="block">
+  <div class="wrap contact">
+    <h2 class="reveal">Let's build something worth running.</h2>
+    <p class="reveal">Happy to walk through any of these systems in detail, or talk about where AI could move the needle for your team.</p>
+    <div class="contact-links reveal">
+      <a class="clink solid" href="mailto:henloe@byu.edu">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        henloe@byu.edu
+      </a>
+      <a class="clink" href="https://github.com/haydenenloe" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>
+        github.com/haydenenloe
+      </a>
+      <a class="clink" href="https://www.linkedin.com/in/haydenenloe" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.3a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.7c0-1.1 0-2.6-1.6-2.6S12.6 13 12.6 14.2V19h-3v-9h2.9v1.2h.04a3.2 3.2 0 0 1 2.9-1.6c3.1 0 3.7 2 3.7 4.7z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+  <div class="wrap"><footer>Hayden Enloe &middot; AI Systems Builder &middot; Founder, Groundwork AI</footer></div>
+</section>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>8));
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%4,3)*70)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
