@@ -26,7 +26,7 @@
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
   .serif{font-family:var(--serif);font-weight:500;letter-spacing:-0.01em}
-  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.02em;color:var(--accent);text-transform:none}
+  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.02em;color:var(--accent)}
 
   /* NAV */
   nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(140%) blur(10px);background:rgba(251,249,245,0.82);border-bottom:1px solid transparent;transition:border-color .3s}
@@ -39,7 +39,7 @@
   .nav-links a:hover{color:var(--ink)}
   .nav-cta{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff!important;padding:9px 18px;border-radius:999px;font-size:.9rem;font-weight:600;box-shadow:0 10px 22px -10px rgba(59,91,219,.6);transition:transform .2s}
   .nav-cta:hover{transform:translateY(-1px)}
-  @media(max-width:720px){.nav-links a:not(.nav-cta){display:none}}
+  @media(max-width:760px){.nav-links a:not(.nav-cta){display:none}}
 
   /* HERO */
   .hero{position:relative;overflow:hidden;padding:92px 0 72px}
@@ -48,7 +48,7 @@
      radial-gradient(620px 380px at 8% 30%,rgba(214,188,140,.16),transparent 70%)}
   .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.7rem,6.2vw,4.6rem);line-height:1.03;letter-spacing:-0.02em;margin:18px 0 22px;max-width:16ch}
   .hero h1 em{font-style:italic;color:var(--accent)}
-  .hero p.lede{font-size:clamp(1.05rem,1.8vw,1.28rem);color:var(--muted);max-width:54ch;line-height:1.55}
+  .hero p.lede{font-size:clamp(1.05rem,1.8vw,1.28rem);color:var(--muted);max-width:56ch;line-height:1.55}
   .hero-cta{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:34px}
   .btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.98rem;box-shadow:0 12px 26px -10px rgba(59,91,219,.55);transition:transform .2s}
   .btn-primary:hover{transform:translateY(-2px)}
@@ -57,7 +57,7 @@
 
   /* STAT STRIP */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px;padding-top:34px;border-top:1px solid var(--line)}
-  .stat .n{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3vw,2.3rem);color:var(--ink);line-height:1}
+  .stat .n{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--ink);line-height:1}
   .stat .l{font-size:.86rem;color:var(--muted);margin-top:7px;line-height:1.35}
   @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr);gap:24px 18px}}
 
@@ -65,13 +65,13 @@
   section.block{padding:84px 0}
   .sec-head{max-width:60ch;margin-bottom:42px}
   .sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;letter-spacing:-0.02em;margin:12px 0 14px}
-  .sec-head p{color:var(--muted);font-size:1.05rem;max-width:56ch}
+  .sec-head p{color:var(--muted);font-size:1.05rem;max-width:58ch}
   .alt-bg{background:var(--alt)}
 
   /* WORK GRID */
   .work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
   @media(max-width:820px){.work-grid{grid-template-columns:1fr}}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px 30px 28px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;position:relative}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px 30px 26px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;position:relative}
   .card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(34,29,23,.05),0 26px 50px -22px rgba(34,29,23,.30)}
   .card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
   .tag{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
@@ -83,19 +83,24 @@
   .card h3{font-family:var(--serif);font-weight:600;font-size:1.42rem;letter-spacing:-0.01em;margin-bottom:4px}
   .card .role{font-size:.85rem;color:var(--accent);font-weight:600;margin-bottom:12px}
   .card p.desc{color:var(--muted);font-size:.97rem;line-height:1.58;margin-bottom:16px}
-  .card ul{list-style:none;margin-bottom:18px}
+  .card ul{list-style:none;margin-bottom:16px}
   .card li{position:relative;padding-left:20px;font-size:.92rem;color:var(--ink);margin-bottom:7px;line-height:1.5}
   .card li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:2px;background:var(--accent);opacity:.55}
-  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:6px}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
   .chip{font-size:.76rem;font-weight:600;color:var(--muted);background:var(--paper);border:1px solid var(--line);padding:4px 10px;border-radius:7px}
+  .repo{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:600;color:var(--accent);white-space:nowrap;transition:opacity .2s}
+  .repo:hover{opacity:.65}
+  .repo svg{width:14px;height:14px}
 
-  /* ALSO BUILT */
-  .also{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:6px}
-  @media(max-width:820px){.also{grid-template-columns:1fr}}
-  .also-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-  .also-item h4{font-weight:600;font-size:1rem;margin-bottom:3px}
-  .also-item h4 .mini{font-size:.74rem;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-left:8px}
-  .also-item p{font-size:.88rem;color:var(--muted);line-height:1.5}
+  /* MINI GRID (foundations) */
+  .mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.mini-grid{grid-template-columns:1fr}}
+  .mini{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+  .mini h4{font-family:var(--serif);font-weight:600;font-size:1.12rem;margin-bottom:8px}
+  .mini p{font-size:.9rem;color:var(--muted);line-height:1.5;margin-bottom:14px}
+  .mini .chips{margin-top:auto;margin-bottom:12px}
+  .mini .chip{font-size:.72rem;padding:3px 8px}
 
   /* CAPABILITIES */
   .cap-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -108,7 +113,7 @@
 
   /* ABOUT */
   .about{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:center}
-  @media(max-width:720px){.about{grid-template-columns:1fr;gap:28px;text-align:left}}
+  @media(max-width:720px){.about{grid-template-columns:1fr;gap:28px}}
   .about img{width:200px;height:240px;object-fit:cover;object-position:center top;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
   @media(max-width:720px){.about img{width:150px;height:180px}}
   .about h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.1;margin:10px 0 16px;letter-spacing:-0.02em}
@@ -125,7 +130,6 @@
   .clink.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
   footer{text-align:center;color:var(--muted);font-size:.82rem;padding:30px 0 46px;border-top:1px solid var(--line);margin-top:60px}
 
-  /* reveal */
   .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
   svg.ic{width:16px;height:16px;flex-shrink:0}
@@ -161,10 +165,10 @@
     </div>
 
     <div class="stats reveal">
-      <div class="stat"><div class="n">3</div><div class="l">live client systems delivered under Groundwork AI</div></div>
-      <div class="stat"><div class="n">810</div><div class="l">dormant leads put back into a sales pipeline by one agent</div></div>
-      <div class="stat"><div class="n">8+</div><div class="l">AI products and apps shipped end to end</div></div>
-      <div class="stat"><div class="n">Claude</div><div class="l">Sonnet 4.6 across agents, RAG, and decision tools</div></div>
+      <div class="stat"><div class="n">13</div><div class="l">AI systems built across clients, products, and labs</div></div>
+      <div class="stat"><div class="n">3</div><div class="l">live client engagements under Groundwork AI</div></div>
+      <div class="stat"><div class="n">810</div><div class="l">dormant leads reactivated by a single agent</div></div>
+      <div class="stat"><div class="n">GenAI</div><div class="l">Claude, GPT-4, RAG, agent frameworks, and transformers</div></div>
     </div>
   </div>
 </header>
@@ -190,7 +194,10 @@
           <li>Trend charts surface depreciation and cost curves over time</li>
           <li>The same pattern, score an asset and explain the call, maps cleanly to risk and underwriting decisions</li>
         </ul>
-        <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Claude</span><span class="chip">Supabase</span><span class="chip">Chart.js</span></div>
+        <div class="card-foot">
+          <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Claude</span><span class="chip">Supabase</span><span class="chip">Chart.js</span></div>
+          <a class="repo" href="https://github.com/haydenenloe/fleet-disposition" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.7c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>Code</a>
+        </div>
       </article>
 
       <!-- Tinted Media -->
@@ -204,7 +211,9 @@
           <li>Compliance built in as guardrails: paced sends, business-hours gating, dead-number detection, opt-out handling</li>
           <li>Persona defined in editable markdown so the client tunes voice without touching code</li>
         </ul>
-        <div class="chips"><span class="chip">Claude Sonnet 4.6</span><span class="chip">n8n</span><span class="chip">GoHighLevel</span><span class="chip">SMS / A2P</span></div>
+        <div class="card-foot">
+          <div class="chips"><span class="chip">Claude Sonnet 4.6</span><span class="chip">n8n</span><span class="chip">GoHighLevel</span><span class="chip">SMS / A2P</span></div>
+        </div>
       </article>
 
       <!-- People Element -->
@@ -218,7 +227,9 @@
           <li>Opportunities ranked by an impact-over-effort-and-cost score, with real 2026 costs</li>
           <li>Shipped a roadmap, a draft AI use policy, a maturity scorecard, a 90-day checklist, and a 16-slide deck</li>
         </ul>
-        <div class="chips"><span class="chip">Discovery</span><span class="chip">ROI scoring</span><span class="chip">Cited RAG design</span><span class="chip">AI governance</span></div>
+        <div class="card-foot">
+          <div class="chips"><span class="chip">Discovery</span><span class="chip">ROI scoring</span><span class="chip">Cited RAG design</span><span class="chip">AI governance</span></div>
+        </div>
       </article>
 
       <!-- LumaLanes -->
@@ -232,7 +243,9 @@
           <li>A daily follow-up engine so hot leads never go cold</li>
           <li>Knowledge base in markdown is the single source of truth the founder edits to change behavior</li>
         </ul>
-        <div class="chips"><span class="chip">Claude</span><span class="chip">Gmail API</span><span class="chip">HubSpot</span><span class="chip">n8n / Keystroke</span></div>
+        <div class="card-foot">
+          <div class="chips"><span class="chip">Claude</span><span class="chip">Gmail API</span><span class="chip">HubSpot</span><span class="chip">n8n / Keystroke</span></div>
+        </div>
       </article>
 
       <!-- Clarity -->
@@ -246,7 +259,10 @@
           <li>Native iOS app with background recording (React Native, Expo)</li>
           <li>Shipped as three surfaces: a Python CLI, an iOS app, and a web front end</li>
         </ul>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Whisper</span><span class="chip">Claude</span><span class="chip">React Native</span><span class="chip">Supabase</span></div>
+        <div class="card-foot">
+          <div class="chips"><span class="chip">Python</span><span class="chip">Whisper</span><span class="chip">Claude</span><span class="chip">React Native</span></div>
+          <a class="repo" href="https://github.com/haydenenloe/therapy-copilot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.7c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>Code</a>
+        </div>
       </article>
 
       <!-- Sales Coach -->
@@ -260,17 +276,90 @@
           <li>A memory loop that extracts weaknesses and feeds them back into the persona</li>
           <li>Deployed and in use at coach.middle-app.com</li>
         </ul>
-        <div class="chips"><span class="chip">Next.js</span><span class="chip">Claude</span><span class="chip">Supabase</span><span class="chip">Web Speech API</span></div>
+        <div class="card-foot">
+          <div class="chips"><span class="chip">Next.js</span><span class="chip">Claude</span><span class="chip">Supabase</span><span class="chip">Web Speech API</span></div>
+        </div>
       </article>
 
     </div>
+  </div>
+</section>
 
-    <p class="eyebrow reveal" style="margin:46px 0 14px">Also built</p>
-    <div class="also">
-      <div class="also-item reveal"><h4>Middle<span class="mini">Multi-channel inbox SaaS</span></h4><p>A unified inbox over email, SMS, and WhatsApp with encrypted credential storage, background email sync, and AI that auto-detects follow-ups. Multi-tenant with row-level security.</p></div>
-      <div class="also-item reveal"><h4>MSP Finder<span class="mini">Acquisition lead pipeline</span></h4><p>A daily Python pipeline that discovers off-market acquisition targets across Apollo, Google Places, and listing sites, enriches and de-dupes them, and pushes qualified leads to Notion.</p></div>
-      <div class="also-item reveal"><h4>Auto PM<span class="mini">Property-management agent</span></h4><p>An AI layer over property management that answers tenant questions by SMS, triages maintenance requests through a clear lifecycle, and routes the rest to the landlord.</p></div>
-      <div class="also-item reveal"><h4>Utah Startup Platform<span class="mini">Gov / civic tech</span></h4><p>A full-stack platform with an AI resource finder and a 3D map of Utah's startup ecosystem. Turborepo monorepo deployed on AWS Lambda and CloudFront via Pulumi.</p></div>
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">More AI systems</p>
+      <h2>Full-stack products with AI at the core.</h2>
+      <p>Larger applications where AI does real work inside the product: reading conversations, triaging requests, scoring leads, and answering questions.</p>
+    </div>
+    <div class="work-grid">
+
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Multi-channel SaaS</span><span class="pill shipped">Built</span></div>
+        <h3>Middle</h3>
+        <div class="role">A unified inbox for leads across every channel</div>
+        <p class="desc">Email, SMS, and WhatsApp in one threaded inbox, with Claude reading each conversation to auto-detect follow-ups, action items, and deadlines, and to enrich contacts. Multi-tenant, with encrypted credentials and background email sync.</p>
+        <div class="card-foot"><div class="chips"><span class="chip">Next.js 15</span><span class="chip">Claude</span><span class="chip">Supabase</span><span class="chip">Twilio / IMAP</span><span class="chip">AES-256 / RLS</span></div></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Property management</span><span class="pill shipped">Built</span></div>
+        <h3>Auto PM</h3>
+        <div class="role">An AI layer over tenant and landlord coordination</div>
+        <p class="desc">Claude answers tenant questions over SMS, walks them through creating a maintenance request, triages it through a clear lifecycle, and routes what needs a human to the landlord with cost context. A role-aware product for two very different users.</p>
+        <div class="card-foot"><div class="chips"><span class="chip">Next.js 15</span><span class="chip">Claude</span><span class="chip">Twilio</span><span class="chip">Supabase</span></div></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Business brokerage</span><span class="pill shipped">Built</span></div>
+        <h3>Broker AI</h3>
+        <div class="role">An AI deal assistant for business brokers</div>
+        <p class="desc">Automates the repetitive load of a brokerage: a 24/7 FAQ handler for buyer inquiries, NDA workflow with e-signature, AI-assisted listing intake, and lead scoring. Built with a primary model and an automatic fallback for resilience.</p>
+        <div class="card-foot"><div class="chips"><span class="chip">GPT-4 + Claude</span><span class="chip">Next.js</span><span class="chip">Supabase</span><span class="chip">DocuSign</span><span class="chip">Twilio</span></div></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="tag">Civic / gov tech</span><span class="pill shipped">Built</span></div>
+        <h3>Utah Startup Platform</h3>
+        <div class="role">An AI resource finder and a 3D ecosystem map</div>
+        <p class="desc">A founder describes their situation in plain language and an AI finder surfaces the right state programs, grants, and mentors, paired with an interactive 3D map of Utah's startup ecosystem. A monorepo deployed to AWS as infrastructure-as-code.</p>
+        <div class="card-foot"><div class="chips"><span class="chip">React 19</span><span class="chip">Hono</span><span class="chip">Drizzle</span><span class="chip">AWS Lambda</span><span class="chip">Pulumi</span></div></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="block alt-bg">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Applied AI &amp; ML foundations</p>
+      <h2>Hands-on across the wider ML stack.</h2>
+      <p>Beyond LLM apps, I have built directly on the lower-level stack: embeddings and vector search, agent frameworks, and transformer models, including local open-source models.</p>
+    </div>
+    <div class="mini-grid">
+
+      <article class="mini reveal">
+        <h4>GenAI research lab</h4>
+        <p>Hands-on builds across the modern GenAI stack: RAG pipelines over ChromaDB vector search, LangGraph agentic workflows with tool use, and CrewAI multi-agent systems running on both OpenAI and local Ollama models.</p>
+        <div class="chips"><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">CrewAI</span><span class="chip">ChromaDB</span><span class="chip">Ollama</span></div>
+        <a class="repo" href="https://github.com/haydenenloe/AI-research" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.7c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>Code</a>
+      </article>
+
+      <article class="mini reveal">
+        <h4>Reddit problem finder</h4>
+        <p>Scrapes a subreddit through the Reddit API and runs HuggingFace transformer sentiment analysis over the posts to surface real customer pain points worth building a product around.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Transformers</span><span class="chip">PRAW</span><span class="chip">NLP</span></div>
+        <a class="repo" href="https://github.com/haydenenloe/redditProblemFinder" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.7c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>Code</a>
+      </article>
+
+      <article class="mini reveal">
+        <h4>Text interpreter (T5)</h4>
+        <p>A full-stack app pairing a React front end with a FastAPI service that runs a T5 transformer to generate natural-language interpretations from a passage and a question. An early end-to-end transformer build.</p>
+        <div class="chips"><span class="chip">FastAPI</span><span class="chip">T5</span><span class="chip">Transformers</span><span class="chip">React</span></div>
+        <a class="repo" href="https://github.com/haydenenloe/ai-bom-interpreter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.7c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>Code</a>
+      </article>
+
     </div>
   </div>
 </section>
@@ -286,31 +375,31 @@
       <div class="cap reveal">
         <h4>AI &amp; LLM systems</h4>
         <ul>
-          <li>Claude (Sonnet 4.6)</li>
+          <li>Claude, GPT-4</li>
           <li>Prompt engineering &amp; caching</li>
           <li>RAG with citations</li>
-          <li>Multi-step agents</li>
+          <li>Multi-step &amp; multi-agent</li>
           <li>Persona &amp; skill design</li>
         </ul>
       </div>
       <div class="cap reveal">
-        <h4>Build &amp; orchestrate</h4>
+        <h4>ML &amp; data</h4>
         <ul>
-          <li>Next.js, React, TypeScript</li>
-          <li>Node, Tailwind</li>
-          <li>n8n &amp; Keystroke</li>
-          <li>Cron / webhook automation</li>
-          <li>Supabase, PostgreSQL</li>
+          <li>Embeddings, vector search</li>
+          <li>LangChain / LangGraph</li>
+          <li>CrewAI agents</li>
+          <li>HuggingFace transformers</li>
+          <li>Local models (Ollama)</li>
         </ul>
       </div>
       <div class="cap reveal">
-        <h4>Data &amp; integrations</h4>
+        <h4>Build &amp; integrate</h4>
         <ul>
-          <li>Twilio, GoHighLevel</li>
-          <li>HubSpot, Gmail / IMAP</li>
-          <li>Whisper, Notion, DocuSign</li>
-          <li>Chart.js, data viz</li>
-          <li>Row-level security</li>
+          <li>Next.js, React, TypeScript</li>
+          <li>Python, Node</li>
+          <li>n8n, Keystroke, cron</li>
+          <li>Supabase, PostgreSQL, AWS</li>
+          <li>Twilio, GHL, HubSpot, Gmail</li>
         </ul>
       </div>
       <div class="cap reveal">
@@ -365,7 +454,7 @@
 <script>
   const nav=document.getElementById('nav');
   addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>8));
-  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%4,3)*70)+'ms';io.observe(el)});
 </script>
 </body>
